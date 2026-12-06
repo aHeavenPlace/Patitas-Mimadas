@@ -599,23 +599,22 @@
     contactForm.addEventListener("submit", (e) => {
       e.preventDefault();
       const nombre = document.getElementById("nombre").value.trim();
-      const email = document.getElementById("email").value.trim();
+      const telefono = document.getElementById("telefono").value.trim();
       const mensaje = document.getElementById("mensaje").value.trim();
 
-      if (!nombre || !email || !mensaje) {
-        formSuccess.textContent = "Por favor completa todos los campos obligatorios.";
+      if (!nombre || !mensaje) {
+        formSuccess.textContent = "Por favor completa tu nombre y el mensaje.";
         formSuccess.classList.add("visible");
         return;
       }
 
-      const mailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-      if (!mailRegex.test(email)) {
-        formSuccess.textContent = "Revisa que el correo electrónico sea válido.";
-        formSuccess.classList.add("visible");
-        return;
-      }
+      const detalleTelefono = telefono ? `\nTeléfono: ${telefono}` : "";
+      const texto = encodeURIComponent(
+        `¡Hola! Soy ${nombre} (Patitas Mimadas, Bucaramanga).${detalleTelefono}\n\n${mensaje}`
+      );
+      window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${texto}`, "_blank", "noopener");
 
-      formSuccess.textContent = "¡Mensaje enviado! Te contactaremos muy pronto.";
+      formSuccess.textContent = "Te abrimos WhatsApp con tu mensaje listo para enviar.";
       formSuccess.classList.add("visible");
       contactForm.reset();
       setTimeout(() => formSuccess.classList.remove("visible"), 6000);
