@@ -1599,17 +1599,6 @@ button {
   margin-bottom: var(--space-3);
 }
 
-.pm-impact {
-  font-size: 0.88rem;
-  font-weight: 800;
-  color: var(--color-ink);
-  background: var(--color-lime-soft);
-  border: 2px solid var(--color-ink);
-  border-radius: var(--radius-sm);
-  padding: var(--space-2) var(--space-3);
-  margin-bottom: var(--space-5);
-}
-
 .pm-price {
   font-family: var(--font-heading);
   font-size: 1.5rem;
@@ -1751,37 +1740,13 @@ button {
   .product-grid {
     grid-template-columns: repeat(3, 1fr);
   }
-  /* En móvil el banner deja de ser un bloque debajo del texto:
-     pasa a ser el fondo verde del hero, fundido bajo un velo oscuro. */
+  /* En móvil el banner no va de fondo: generaba ruido detrás del texto.
+     El hero queda en verde noche limpio con su resplandor lima. */
   .hero::after {
-    content: "";
-    position: absolute;
-    inset: 0;
-    z-index: 1;
-    background: linear-gradient(
-      180deg,
-      rgba(4, 21, 13, 0.52) 0%,
-      rgba(4, 21, 13, 0.76) 58%,
-      var(--color-night) 100%
-    );
-    pointer-events: none;
+    display: none;
   }
   .hero-media {
-    position: absolute;
-    inset: 0;
-    z-index: 0;
-    display: block;
-    pointer-events: none;
-  }
-  .hero-media__img {
-    width: 100%;
-    height: 100%;
-    max-height: none;
-    object-fit: cover;
-    object-position: 74% center;
-    opacity: 0.4;
-    -webkit-mask-image: none;
-    mask-image: none;
+    display: none;
   }
 }
 

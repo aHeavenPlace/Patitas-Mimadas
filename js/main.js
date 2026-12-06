@@ -392,7 +392,6 @@
   const pmSpecies = document.getElementById("pmSpecies");
   const pmTitle = document.getElementById("pmTitle");
   const pmDesc = document.getElementById("pmDesc");
-  const pmImpact = document.getElementById("pmImpact");
   const pmPrice = document.getElementById("pmPrice");
   const pmQtyMinus = document.getElementById("pmQtyMinus");
   const pmQtyPlus = document.getElementById("pmQtyPlus");
@@ -421,7 +420,6 @@
     pmSpecies.textContent = speciesLabels[product.species] || "";
     pmTitle.textContent = product.name;
     pmDesc.textContent = product.desc;
-    pmImpact.textContent = product.impact ? `Tu compra también ayuda: ${product.impact}` : "";
     pmPrice.textContent = `${formatCOP(product.price)} COP`;
     pmQtyVal.textContent = "1";
 
