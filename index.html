@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Patitas Mimadas — Refugio de animales en Bucaramanga. Un hogar para perros y gatos que necesitan una familia. Adopciones, donaciones y tienda solidaria.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Patitas Mimadas · Un hogar para cada vida">
+  <meta property="og:description" content="Refugio de animales en Bucaramanga. Cada vida merece una segunda oportunidad. Adopta, dona o acompaña.">
+  <meta property="og:locale" content="es_CO">
+  <meta name="twitter:card" content="summary_large_image">
+  <title>Patitas Mimadas · Un hogar para cada vida</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito+Sans:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="design-system/tokens.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- ============ ENCABEZADO ============ -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <a href="#inicio" class="brand">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="#073B22" aria-hidden="true" focusable="false"><ellipse cx="12" cy="16.6" rx="4.3" ry="3.5"/><circle cx="5.4" cy="11.6" r="1.85"/><circle cx="8.9" cy="8.1" r="2.05"/><circle cx="15.1" cy="8.1" r="2.05"/><circle cx="18.6" cy="11.6" r="1.85"/></svg></span>
+        <span class="brand-text">
+          <span class="brand-name">Patitas Mimadas</span>
+          <span class="brand-tagline">Bucaramanga · Refugio</span>
+        </span>
+      </a>
+      <nav aria-label="Navegación principal">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#inicio" class="active">Inicio</a></li>
+          <li><a href="#tienda">Tienda</a></li>
+          <li><a href="#adopcion">Adopciones</a></li>
+          <li><a href="#historia">Historia</a></li>
+          <li><a href="#donar">Donaciones</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <a href="#donar" class="nav-cta">Donar</a>
+        <button type="button" class="cart-open-btn" id="cartOpenBtn" aria-label="Ver carrito">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M2 3h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L22 11H6"/></svg>
+          <span class="cart-badge" id="cartCount">0</span>
+        </button>
+        <button class="nav-toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="inicio">
+      <div class="content hero-grid">
+        <div class="hero-content">
+          <h1 class="hero-title">Cada vida merece<br><em class="hl hl-first">una segunda</em><br><em class="hl hl-last">oportunidad</em></h1>
+          <p class="hero-lead">En Patitas Mimadas rescatamos, alimentamos y buscamos hogar para perros y gatos en Bucaramanga. Cada compra en nuestra tienda financia su cuidado diario.</p>
+          <div class="hero-actions">
+            <a href="#tienda" class="btn-primary">Explorar la tienda <span aria-hidden="true">→</span></a>
+            <a href="#adopcion" class="link-editorial">Conocer a los rescatados <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+        <div class="hero-media">
+          <img class="hero-media__img" src="assets/banner.jpg" alt="Logo de Patitas Mimadas: un gato blanco y negro junto a un gran corazón verde lima con el nombre del refugio" loading="eager" fetchpriority="high">
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TIENDA ============ -->
+    <section class="section catalog" id="tienda">
+      <div class="content">
+        <div class="catalog-top">
+          <div class="section-header-left">
+            <h2 class="section-title">Tienda solidaria</h2>
+            <p class="section-subtitle">Alimento, juguetes y cuidado para tu mascota. Haz clic en cualquier producto para ver detalles y pedir por WhatsApp.</p>
+          </div>
+          <div class="catalog-category-nav" id="catalogCategoryNav" role="group" aria-label="Filtrar productos">
+            <button type="button" class="catalog-category-btn active" data-category="todo" aria-pressed="true">Todos</button>
+            <button type="button" class="catalog-category-btn" data-category="perros" aria-pressed="false">Perros</button>
+            <button type="button" class="catalog-category-btn" data-category="gatos" aria-pressed="false">Gatos</button>
+            <button type="button" class="catalog-category-btn" data-category="juguetes" aria-pressed="false">Juguetes</button>
+            <button type="button" class="catalog-category-btn" data-category="alimentacion" aria-pressed="false">Alimentación</button>
+            <button type="button" class="catalog-category-btn" data-category="accesorios" aria-pressed="false">Accesorios</button>
+            <button type="button" class="catalog-category-btn" data-category="cuidado" aria-pressed="false">Cuidado</button>
+          </div>
+        </div>
+        <div class="product-grid" id="productGrid"></div>
+      </div>
+    </section>
+
+    <!-- ============ ADOPCIONES ============ -->
+    <section class="section adoptions" id="adopcion">
+      <div class="content">
+        <div class="section-header-split">
+          <h2 class="section-title">La familia que espera</h2>
+          <p class="section-subtitle">Cada animal rescatado llega con un nombre y una historia. Conócelos y escríbenos por WhatsApp para iniciar el proceso de adopción.</p>
+        </div>
+        <div class="adoptions-grid" id="featuredGrid"></div>
+      </div>
+    </section>
+
+    <!-- ============ HISTORIA ============ -->
+    <section class="section story" id="historia">
+      <div class="content">
+        <div class="story-inner">
+          <div class="story-text">
+            <h2 class="section-title">Desde 2020 cuidando vidas en Bucaramanga</h2>
+            <p>Empezamos con un grupo pequeño de personas convencidas de que ningún perro o gato debía quedar a la deriva. Desde entonces cuidamos, alimentamos y rehabilitamos a cada animal que llega al refugio.</p>
+            <p>Hoy sostenemos el refugio entre adopciones responsables, aportes de la comunidad y nuestra tienda solidaria: comenzamos cuidando, y seguimos cuidando.</p>
+            <div class="story-cta">
+              <a href="#adopcion" class="link-editorial">Ver animales en adopción <span aria-hidden="true">→</span></a>
+              <a href="#donar" class="btn-secondary">Apoyar al refugio</a>
+            </div>
+          </div>
+          <div class="story-gallery">
+            <img class="story-card" src="assets/AboutUS/1.jpg" alt="Gatito rescatado en el refugio" loading="lazy">
+            <img class="story-card" src="assets/AboutUS/2.jpg" alt="Perrita rescatada mirando a cámara" loading="lazy">
+            <img class="story-card" src="assets/AboutUS/3.jpg" alt="Animal rescatado en recuperación" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ DONACIONES ============ -->
+    <section class="section donate" id="donar">
+      <div class="content">
+        <div class="donate-band">
+          <div class="donate-copy">
+            <h2>Tu donación sostiene el refugio</h2>
+            <p>Cada aporte cubre alimento diario, vacunas, esterilizaciones y atención veterinaria de urgencia en Bucaramanga. Puedes elegir un monto sugerido o definir el tuyo directamente por WhatsApp.</p>
+          </div>
+          <div class="donate-panel">
+            <div class="donate-amount-selector" id="donationAmountSelector" role="group" aria-label="Montos sugeridos de donación">
+              <button type="button" class="donate-amount-btn selected" data-amount="25000" aria-pressed="true">
+                <span class="amount">$25.000</span>
+                <span class="label">Alimentación</span>
+              </button>
+              <button type="button" class="donate-amount-btn" data-amount="50000" aria-pressed="false">
+                <span class="amount">$50.000</span>
+                <span class="label">Veterinaria</span>
+              </button>
+              <button type="button" class="donate-amount-btn" data-amount="100000" aria-pressed="false">
+                <span class="amount">$100.000</span>
+                <span class="label">Medicina</span>
+              </button>
+            </div>
+            <a href="#contacto" class="btn-donate" id="donationBtn">Donar por WhatsApp <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACTO ============ -->
+    <section class="section contact" id="contacto">
+      <div class="content">
+        <div class="contact-grid">
+          <div class="contact-info">
+            <h2 class="section-title">¿Cómo ayudar a los animales?</h2>
+            <p class="section-subtitle">Nosotros cuidamos, alimentamos y protegemos. Hay cinco formas concretas de sumarte.</p>
+            <ul class="help-list">
+              <li><strong>Adopción responsable</strong><span>Abrir tu hogar a un perro o gato que busca familia definitiva.</span></li>
+              <li><strong>Donaciones</strong><span>Alimento concentrado, arena, medicamentos e insumos veterinarios.</span></li>
+              <li><strong>Voluntariado</strong><span>Jornadas de paseos, baño, limpieza y acompañamiento en el refugio.</span></li>
+              <li><strong>Difusión</strong><span>Compartir nuestras publicaciones de rescate y adopción en redes.</span></li>
+              <li><strong>Tienda solidaria</strong><span>Comprar productos para tu mascota sabiendo que el margen apoya al refugio.</span></li>
+            </ul>
+          </div>
+          <form class="contact-form" id="contactForm">
+            <h3>Escríbenos</h3>
+            <p class="form-hint">Te responderemos lo antes posible.</p>
+            <div class="form-group"><label for="nombre">Nombre completo</label><input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required></div>
+            <div class="form-group"><label for="email">Email</label><input type="email" id="email" name="email" placeholder="tu@email.com" required></div>
+            <div class="form-group"><label for="telefono">Teléfono (opcional)</label><input type="tel" id="telefono" name="telefono" placeholder="+57 300 000 0000"></div>
+            <div class="form-group"><label for="mensaje">Mensaje</label><textarea id="mensaje" name="mensaje" placeholder="¿Tienes preguntas, quieres adoptar o ayudar?" required></textarea></div>
+            <button type="submit" class="btn-submit">Enviar mensaje <span aria-hidden="true">→</span></button>
+            <div class="form-success" id="formSuccess">¡Mensaje enviado! Te contactaremos pronto.</div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ PIE DE PÁGINA ============ -->
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h4>Patitas Mimadas</h4>
+        <p>Un hogar para las vidas que más necesitan.</p>
+        <p class="footer-location">Refugio de animales · Bucaramanga, Santander, Colombia</p>
+      </div>
+      <div class="footer-col">
+        <h4>Navegación</h4>
+        <ul>
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#tienda">Tienda</a></li>
+          <li><a href="#adopcion">Adopciones</a></li>
+          <li><a href="#donar">Donaciones</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contacto</h4>
+        <ul>
+          <li><a href="mailto:info@patitasmimadas.com">info@patitasmimadas.com</a></li>
+          <li><a href="tel:+573000000000">+57 300 000 0000</a></li>
+          <li><a href="https://instagram.com/patitasmimadas" target="_blank" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Síguenos</h4>
+        <p>¿Te gustaría conocer más historias de rescate? Síguenos y compártelas.</p>
+        <div class="social-icons">
+          <a href="#" aria-label="Instagram">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </a>
+          <a href="#" aria-label="Facebook">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          </a>
+          <a href="#" aria-label="WhatsApp">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-credit">&copy; 2026 Patitas Mimadas · Bucaramanga, Santander<br>Dedicado a cada vida que merece una segunda oportunidad.</div>
+  </footer>
+
+  <!-- ============ CARRITO ============ -->
+  <div class="cart-overlay" id="cartOverlay"></div>
+
+  <div class="cart-modal" id="cartModal" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Carrito de compras">
+    <div class="cart-window">
+      <div class="cart-header">
+        <h2>Tu pedido</h2>
+        <span class="count" id="cartCountLabel">0 productos</span>
+        <button class="btn-close" id="cartCloseBtn" aria-label="Cerrar carrito">✕</button>
+      </div>
+      <div class="cart-list" id="cartList"><p class="cart-empty">Tu carrito está vacío.</p></div>
+      <div class="cart-footer" id="cartFooter">
+        <div class="cart-total-row"><span class="label">Total</span><span class="total" id="cartTotal">$0</span></div>
+        <div class="cart-actions">
+          <button class="btn-donate" id="cartConfirm">Confirmar por WhatsApp <span aria-hidden="true">→</span></button>
+          <p class="donation-note">Te redirigiremos a WhatsApp para completar el pago.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ VISTA RÁPIDA DE PRODUCTO ============ -->
+  <div class="product-overlay" id="productOverlay"></div>
+
+  <div class="product-modal" id="productModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="pmTitle">
+    <div class="product-window">
+      <button type="button" class="btn-close pm-close" id="pmCloseBtn" aria-label="Cerrar vista de producto">✕</button>
+      <div class="pm-media">
+        <img id="pmImg" src="assets/banner.jpg" alt="Vista previa del producto">
+      </div>
+      <div class="pm-body">
+        <div class="pm-meta"><span class="pm-badge-inline" id="pmBadge"></span> · <span id="pmSpecies"></span></div>
+        <h2 class="pm-title" id="pmTitle"></h2>
+        <p class="pm-desc" id="pmDesc"></p>
+        <p class="pm-impact" id="pmImpact"></p>
+        <div class="pm-price" id="pmPrice"></div>
+        <div class="pm-controls">
+          <div class="pm-qty" aria-label="Cantidad">
+            <button type="button" class="qty-btn" id="pmQtyMinus" aria-label="Disminuir cantidad">−</button>
+            <span class="qty-val" id="pmQtyVal">1</span>
+            <button type="button" class="qty-btn" id="pmQtyPlus" aria-label="Aumentar cantidad">+</button>
+          </div>
+          <button type="button" class="btn-primary pm-add-btn" id="pmAddBtn">Agregar al carrito</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

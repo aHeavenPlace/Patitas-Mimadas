@@ -1,0 +1,65 @@
+/* ============================================================
+   Patitas Mimadas — Design Tokens (Corazón Lima · v2 test)
+   Fuente: assets/banner.jpg (logo real del refugio)
+   - Corazón lima sampled: #94D839 / #A6E33F / #B6EB4C
+   - Tinta del wordmark sampled: #073B22
+   - Fondo de la obra: negro verdoso -> --color-night
+   ============================================================ */
+
+:root {
+  /* === PRIMITIVAS (desde el logo real) === */
+  --color-night: #04150D;
+  --color-ink: #073B22;
+  --color-ink-soft: #2E5B3F;
+  --color-lime: #94D839;
+  --color-lime-bright: #B6EB4C;
+  --color-lime-soft: #EFF7D9;
+  --color-lime-deep: #3F6B0A;
+  --color-cream: #FBFFF3;
+  --color-porcelain: #FFFFFF;
+  --color-border-soft: #D8EBC0;
+
+  /* === SEMÁNTICOS === */
+  --color-background: var(--color-cream);
+  --color-background-alt: var(--color-lime-soft);
+  --color-surface: var(--color-porcelain);
+  --color-surface-dark: var(--color-night);
+  --color-foreground: var(--color-ink);
+  --color-foreground-muted: var(--color-ink-soft);
+  --color-foreground-on-dark: var(--color-cream);
+  --color-primary: var(--color-lime);
+  --color-primary-hover: var(--color-lime-bright);
+  --color-primary-foreground: var(--color-ink);
+  --color-accent: var(--color-lime);
+  --color-border: var(--color-ink);
+  --color-ring: var(--color-ink);
+
+  /* === TIPOGRAFÍA (redonda y chunky, como el lettering del logo) === */
+  --font-heading: "Fredoka", "Nunito Sans", system-ui, -apple-system, sans-serif;
+  --font-body: "Nunito Sans", system-ui, -apple-system, sans-serif;
+
+  /* === ESPACIADO === */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 64px;
+  --space-9: 88px;
+
+  /* === RADIOS (sticker redondeado) === */
+  --radius-sm: 12px;
+  --radius-md: 20px;
+  --radius-lg: 28px;
+  --radius-pill: 999px;
+
+  /* === ELEVACIÓN (sombra dura tipo sticker) === */
+  --shadow-sticker: 6px 6px 0 var(--color-ink);
+  --shadow-sticker-sm: 4px 4px 0 var(--color-ink);
+  --shadow-modal: 0 24px 60px rgba(4, 21, 13, 0.35);
+
+  --max-width: 1180px;
+  --nav-height: 76px;
+}

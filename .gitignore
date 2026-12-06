@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Logs locales
+*.log
+.DS_Store
+Thumbs.db
+
+# Config locales (no subir credenciales)
+.env
+.env.local
+
+# Imaginería generada local
+caching-output/
+
+# El directorio de entrega (desplegable)
+dist/
+build/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Herramientas locales de diseño y previews (no hacen parte del sitio)
+.impeccable/
+assets/preview/
+
+# Si usás Node (no necesario actualmente, pero útil)
+node_modules/
+npm-debug.log*
