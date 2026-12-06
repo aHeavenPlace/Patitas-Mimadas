@@ -1930,7 +1930,10 @@ button {
   }
 
   .cart-modal {
-    width: 100%;
+    /* En móvil no ocupa toda la pantalla: panel parcial con la página
+       visible detrás a la izquierda (tocable para cerrar). */
+    width: min(86vw, 360px);
+    border-radius: var(--radius-lg) 0 0 var(--radius-lg);
   }
 
   .product-window {
